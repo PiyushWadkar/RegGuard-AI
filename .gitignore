@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+npm-debug.log
+
+# React
+dist/
+build/
+
+# Environment
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Models
+models/
+*.bin
+*.pt
+*.onnx
+
+# Vector DB
+chroma_db/
+faiss_index/
+
+# Cache
+.cache/
+
+# Python cache
+.pytest_cache/
+
+# SQLite
+*.db

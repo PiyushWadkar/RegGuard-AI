@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Fraunces', serif;
+  --font-body: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --color-ink: #0F1720;
+  --color-panel: #16212C;
+  --color-panel-raised: #1C2A38;
+  --color-hairline: #2A3B4A;
+  --color-hairline-bright: #3A4F60;
+
+  --color-text-primary: #E8EDF2;
+  --color-text-muted: #8296A8;
+  --color-text-faint: #56697A;
+
+  --color-brass: #C9A15C;
+  --color-brass-bright: #D9B571;
+  --color-brass-dim: #8A713F;
+
+  --color-risk-critical: #D6564A;
+  --color-risk-high: #E0A030;
+  --color-risk-medium: #4C8FD6;
+  --color-risk-low: #4CAF7D;
+}
+
+html {
+  background: var(--color-ink);
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Ledger paper texture: extremely subtle horizontal rule lines */
+.ledger-texture {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 27px,
+    rgba(255,255,255,0.014) 28px
+  );
+}
+
+.seal-ring {
+  animation: seal-appear 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes seal-appear {
+  0% { transform: scale(0.7) rotate(-8deg); opacity: 0; }
+  100% { transform: scale(1) rotate(-6deg); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .seal-ring { animation: none; }
+  * { transition: none !important; animation: none !important; }
+}
+
+::selection {
+  background: var(--color-brass-dim);
+  color: var(--color-text-primary);
+}
+
+/* focus visibility */
+a:focus-visible, button:focus-visible, input:focus-visible, [tabindex]:focus-visible {
+  outline: 2px solid var(--color-brass);
+  outline-offset: 2px;
+}
