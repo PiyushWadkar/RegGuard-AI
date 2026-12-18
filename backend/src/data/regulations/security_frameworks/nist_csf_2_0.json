@@ -1,0 +1,48 @@
+{
+  "source": "NIST Cybersecurity Framework",
+  "version": "CSF 2.0",
+  "records": [
+    {
+      "clause_id": "NIST-GV",
+      "title": "Govern",
+      "requirement_text": "Establish and monitor cybersecurity risk-management strategy, policies, roles and responsibilities.",
+      "keywords": "governance,risk management,policy,roles",
+      "applicable_domain": "cybersecurity,governance"
+    },
+    {
+      "clause_id": "NIST-ID",
+      "title": "Identify",
+      "requirement_text": "Understand assets, cybersecurity risks, dependencies and improvement priorities.",
+      "keywords": "asset management,risk assessment,dependencies",
+      "applicable_domain": "cybersecurity,risk management"
+    },
+    {
+      "clause_id": "NIST-PR",
+      "title": "Protect",
+      "requirement_text": "Use safeguards for identity, access control, data security, platform security and resilience.",
+      "keywords": "access control,identity,data security",
+      "applicable_domain": "cybersecurity,protection"
+    },
+    {
+      "clause_id": "NIST-DE",
+      "title": "Detect",
+      "requirement_text": "Find and analyse possible cybersecurity attacks and compromises through monitoring and analysis.",
+      "keywords": "monitoring,anomaly detection,security events",
+      "applicable_domain": "cybersecurity,detection"
+    },
+    {
+      "clause_id": "NIST-RS",
+      "title": "Respond",
+      "requirement_text": "Take action on detected incidents through management, analysis, reporting and mitigation.",
+      "keywords": "incident response,mitigation",
+      "applicable_domain": "cybersecurity,incident response"
+    },
+    {
+      "clause_id": "NIST-RC",
+      "title": "Recover",
+      "requirement_text": "Restore affected assets and operations and communicate recovery activities and improvements.",
+      "keywords": "recovery,restoration,resilience",
+      "applicable_domain": "cybersecurity,recovery"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "source": "OWASP Application Security Verification Standard",
+  "version": "ASVS 5.0.0",
+  "records": [
+    {
+      "clause_id": "ASVS-V1",
+      "title": "Encoding and Sanitization",
+      "requirement_text": "Validate, sanitize and safely encode untrusted input and output according to context.",
+      "keywords": "input validation,output encoding,sanitization,XSS",
+      "applicable_domain": "application security"
+    },
+    {
+      "clause_id": "ASVS-V2",
+      "title": "Validation and Business Logic",
+      "requirement_text": "Validate security-relevant business rules and enforce authorization on the server side.",
+      "keywords": "business logic,validation,authorization",
+      "applicable_domain": "application security"
+    },
+    {
+      "clause_id": "ASVS-V4",
+      "title": "API and Web Service",
+      "requirement_text": "Secure APIs through authentication, authorization, input validation, rate controls and protection of sensitive responses.",
+      "keywords": "API,REST,authorization,rate limiting",
+      "applicable_domain": "API,application security"
+    },
+    {
+      "clause_id": "ASVS-V7",
+      "title": "Error Handling and Logging",
+      "requirement_text": "Handle errors safely and implement security-relevant logging without exposing secrets or sensitive information.",
+      "keywords": "error handling,logging,secrets",
+      "applicable_domain": "application security,logging"
+    }
+  ]
+}

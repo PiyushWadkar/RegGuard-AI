@@ -1,0 +1,27 @@
+{
+  "source": "CERT-In Directions under Section 70B of the Information Technology Act, 2000",
+  "version": "28 April 2022",
+  "records": [
+    {
+      "clause_id": "CERTIN-LOG-180",
+      "title": "ICT system logs",
+      "requirement_text": "Enable required ICT-system logs and securely maintain them for the prescribed rolling 180-day period within India.",
+      "keywords": "logs,180 days,retention,India",
+      "applicable_domain": "cybersecurity,logging,India"
+    },
+    {
+      "clause_id": "CERTIN-INCIDENT",
+      "title": "Incident reporting",
+      "requirement_text": "Report specified cyber security incidents to CERT-In within the prescribed time and mechanism.",
+      "keywords": "incident reporting,CERT-In,cyber incident",
+      "applicable_domain": "incident response,cybersecurity,India"
+    },
+    {
+      "clause_id": "CERTIN-POC",
+      "title": "Point of contact",
+      "requirement_text": "Designate and maintain the required point of contact for communications with CERT-In.",
+      "keywords": "point of contact,CERT-In",
+      "applicable_domain": "governance,incident response,India"
+    }
+  ]
+}

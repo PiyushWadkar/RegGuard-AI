@@ -1,0 +1,27 @@
+{
+  "source": "UIDAI / Aadhaar security and authentication requirements",
+  "version": "Current applicable UIDAI requirements",
+  "records": [
+    {
+      "clause_id": "UIDAI-DATA",
+      "title": "Aadhaar data protection",
+      "requirement_text": "Protect Aadhaar-related identity and authentication information against unauthorised access, disclosure, alteration and misuse.",
+      "keywords": "Aadhaar,UID,identity,authentication",
+      "applicable_domain": "identity,government,India"
+    },
+    {
+      "clause_id": "UIDAI-AUTH",
+      "title": "Authentication security",
+      "requirement_text": "Apply appropriate controls for Aadhaar authentication transactions, credentials, access and supporting systems.",
+      "keywords": "Aadhaar authentication,credentials,access control",
+      "applicable_domain": "identity,authentication,India"
+    },
+    {
+      "clause_id": "UIDAI-LOG",
+      "title": "Audit records",
+      "requirement_text": "Maintain required records and audit information for authentication-related operations and security monitoring.",
+      "keywords": "audit,logs,authentication transaction",
+      "applicable_domain": "identity,logging,India"
+    }
+  ]
+}

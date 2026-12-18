@@ -1,0 +1,41 @@
+{
+  "source": "Digital Personal Data Protection Act, 2023",
+  "version": "Act No. 22 of 2023",
+  "records": [
+    {
+      "clause_id": "DPDP-4",
+      "title": "Grounds for processing",
+      "requirement_text": "Process digital personal data only for a lawful purpose and in accordance with the Act.",
+      "keywords": "personal data,lawful purpose,processing,consent",
+      "applicable_domain": "privacy,data protection,India"
+    },
+    {
+      "clause_id": "DPDP-6",
+      "title": "Notice",
+      "requirement_text": "Provide required information to a Data Principal when requesting consent.",
+      "keywords": "notice,consent,data principal",
+      "applicable_domain": "privacy,data protection,India"
+    },
+    {
+      "clause_id": "DPDP-7",
+      "title": "Consent",
+      "requirement_text": "Consent should be free, specific, informed and unambiguous, with clear affirmative action.",
+      "keywords": "consent,affirmative action,informed",
+      "applicable_domain": "privacy,data protection,India"
+    },
+    {
+      "clause_id": "DPDP-8",
+      "title": "Security safeguards",
+      "requirement_text": "Implement appropriate technical and organisational measures and reasonable security safeguards against personal-data breaches.",
+      "keywords": "security safeguards,technical measures,breach",
+      "applicable_domain": "privacy,security,India"
+    },
+    {
+      "clause_id": "DPDP-12",
+      "title": "Erasure",
+      "requirement_text": "Erase personal data when retention is no longer necessary, subject to applicable legal requirements.",
+      "keywords": "erasure,retention,deletion",
+      "applicable_domain": "privacy,data lifecycle,India"
+    }
+  ]
+}

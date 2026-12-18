@@ -1,0 +1,27 @@
+{
+  "source": "Digital Personal Data Protection Rules, 2025",
+  "version": "G.S.R. 846(E), 13 November 2025",
+  "records": [
+    {
+      "clause_id": "DPDP-R6",
+      "title": "Security safeguards",
+      "requirement_text": "Apply prescribed safeguards for personal data, including appropriate access, logging, monitoring and resilience controls.",
+      "keywords": "security safeguards,access control,logging,monitoring",
+      "applicable_domain": "privacy,security,India"
+    },
+    {
+      "clause_id": "DPDP-R7",
+      "title": "Breach intimation",
+      "requirement_text": "Follow prescribed process and information requirements for personal-data breach notification.",
+      "keywords": "breach,notification,incident",
+      "applicable_domain": "privacy,incident response,India"
+    },
+    {
+      "clause_id": "DPDP-R8",
+      "title": "Retention and erasure",
+      "requirement_text": "Apply prescribed retention and erasure requirements to personal data and associated records.",
+      "keywords": "retention,erasure,deletion",
+      "applicable_domain": "privacy,data lifecycle,India"
+    }
+  ]
+}

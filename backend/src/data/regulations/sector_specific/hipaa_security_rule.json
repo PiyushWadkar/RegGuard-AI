@@ -1,0 +1,41 @@
+{
+  "source": "HIPAA Security Rule",
+  "version": "45 CFR Part 164, Subpart C",
+  "records": [
+    {
+      "clause_id": "HIPAA-308",
+      "title": "Administrative safeguards",
+      "requirement_text": "Implement administrative safeguards including risk analysis, risk management, security responsibility and workforce security.",
+      "keywords": "risk analysis,risk management,workforce security",
+      "applicable_domain": "healthcare,ePHI,US"
+    },
+    {
+      "clause_id": "HIPAA-312-A",
+      "title": "Access control",
+      "requirement_text": "Allow access to electronic protected health information only to authorised persons or software programs.",
+      "keywords": "access control,ePHI,authorization",
+      "applicable_domain": "healthcare,ePHI,US"
+    },
+    {
+      "clause_id": "HIPAA-312-B",
+      "title": "Audit controls",
+      "requirement_text": "Record and examine activity in systems containing electronic protected health information.",
+      "keywords": "audit controls,logging,ePHI,monitoring",
+      "applicable_domain": "healthcare,ePHI,US"
+    },
+    {
+      "clause_id": "HIPAA-312-C",
+      "title": "Integrity controls",
+      "requirement_text": "Protect electronic protected health information from improper alteration or destruction.",
+      "keywords": "integrity,tampering,ePHI",
+      "applicable_domain": "healthcare,ePHI,US"
+    },
+    {
+      "clause_id": "HIPAA-312-E",
+      "title": "Transmission security",
+      "requirement_text": "Protect electronic protected health information transmitted over electronic communications networks.",
+      "keywords": "transmission security,encryption,ePHI",
+      "applicable_domain": "healthcare,ePHI,US"
+    }
+  ]
+}

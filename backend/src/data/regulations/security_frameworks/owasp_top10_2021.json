@@ -1,0 +1,55 @@
+{
+  "source": "OWASP Top 10",
+  "version": "2021",
+  "records": [
+    {
+      "clause_id": "OWASP-A01",
+      "title": "Broken Access Control",
+      "requirement_text": "Enforce server-side authorization and deny access by default.",
+      "keywords": "access control,authorization,IDOR,privilege escalation",
+      "applicable_domain": "web,application security"
+    },
+    {
+      "clause_id": "OWASP-A02",
+      "title": "Cryptographic Failures",
+      "requirement_text": "Protect sensitive data with appropriate cryptography and avoid plaintext transmission and improper key handling.",
+      "keywords": "encryption,cryptography,TLS,secrets",
+      "applicable_domain": "web,application security"
+    },
+    {
+      "clause_id": "OWASP-A03",
+      "title": "Injection",
+      "requirement_text": "Prevent untrusted input from being interpreted as commands or queries using safe APIs and parameterization.",
+      "keywords": "SQL injection,command injection,XSS,parameterized queries",
+      "applicable_domain": "web,application security"
+    },
+    {
+      "clause_id": "OWASP-A05",
+      "title": "Security Misconfiguration",
+      "requirement_text": "Use secure configurations, remove unnecessary features and credentials, and maintain security settings.",
+      "keywords": "misconfiguration,default credentials,hardening",
+      "applicable_domain": "web,application security"
+    },
+    {
+      "clause_id": "OWASP-A07",
+      "title": "Identification and Authentication Failures",
+      "requirement_text": "Implement robust authentication and session-management controls and protect credentials.",
+      "keywords": "authentication,session,password,MFA",
+      "applicable_domain": "web,identity"
+    },
+    {
+      "clause_id": "OWASP-A09",
+      "title": "Security Logging and Monitoring Failures",
+      "requirement_text": "Implement useful security logging and monitoring without exposing sensitive information in logs.",
+      "keywords": "logging,monitoring,audit,sensitive data",
+      "applicable_domain": "web,logging"
+    },
+    {
+      "clause_id": "OWASP-A10",
+      "title": "SSRF",
+      "requirement_text": "Validate and restrict server-side requests so applications cannot access unintended resources.",
+      "keywords": "SSRF,URL validation,network access",
+      "applicable_domain": "web,application security"
+    }
+  ]
+}

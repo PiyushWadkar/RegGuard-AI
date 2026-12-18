@@ -1,0 +1,41 @@
+{
+  "source": "General Data Protection Regulation (EU) 2016/679",
+  "version": "Regulation (EU) 2016/679",
+  "records": [
+    {
+      "clause_id": "GDPR-5",
+      "title": "Processing principles",
+      "requirement_text": "Follow lawfulness, fairness, transparency, purpose limitation, data minimisation, storage limitation and integrity/confidentiality.",
+      "keywords": "lawfulness,transparency,data minimisation,confidentiality",
+      "applicable_domain": "privacy,data protection,EU"
+    },
+    {
+      "clause_id": "GDPR-6",
+      "title": "Lawful basis",
+      "requirement_text": "Processing must have an applicable lawful basis such as consent, contract, legal obligation or legitimate interests.",
+      "keywords": "lawful basis,consent,contract",
+      "applicable_domain": "privacy,data protection,EU"
+    },
+    {
+      "clause_id": "GDPR-25",
+      "title": "Privacy by design",
+      "requirement_text": "Implement data-protection principles through appropriate technical and organisational measures by design and default.",
+      "keywords": "privacy by design,privacy by default,data minimisation",
+      "applicable_domain": "privacy,secure development,EU"
+    },
+    {
+      "clause_id": "GDPR-32",
+      "title": "Security of processing",
+      "requirement_text": "Implement risk-appropriate security measures including encryption, confidentiality, integrity, availability and resilience.",
+      "keywords": "encryption,confidentiality,integrity,availability",
+      "applicable_domain": "privacy,security,EU"
+    },
+    {
+      "clause_id": "GDPR-33",
+      "title": "Breach notification",
+      "requirement_text": "Notify the supervisory authority of a qualifying personal-data breach within the required timeframe unless an applicable exception applies.",
+      "keywords": "breach notification,supervisory authority,incident",
+      "applicable_domain": "privacy,incident response,EU"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "source": "PCI DSS",
+  "version": "Version 4.0.1",
+  "records": [
+    {
+      "clause_id": "PCI-1",
+      "title": "Network security controls",
+      "requirement_text": "Maintain network security controls that protect the cardholder data environment.",
+      "keywords": "network security,firewall,CDE",
+      "applicable_domain": "payments,cardholder data"
+    },
+    {
+      "clause_id": "PCI-3",
+      "title": "Stored account data",
+      "requirement_text": "Protect stored account data and minimise exposure of sensitive authentication and cardholder information.",
+      "keywords": "stored account data,cardholder data",
+      "applicable_domain": "payments,cardholder data"
+    },
+    {
+      "clause_id": "PCI-4",
+      "title": "Data in transit",
+      "requirement_text": "Protect cardholder data with strong cryptography when transmitted over open public networks.",
+      "keywords": "encryption,cryptography,transmission,TLS",
+      "applicable_domain": "payments,cardholder data"
+    },
+    {
+      "clause_id": "PCI-7",
+      "title": "Restrict access",
+      "requirement_text": "Restrict access to system components and cardholder data according to need-to-know and least privilege.",
+      "keywords": "least privilege,access control,authorization",
+      "applicable_domain": "payments,access control"
+    },
+    {
+      "clause_id": "PCI-8",
+      "title": "Authentication",
+      "requirement_text": "Use unique identification and required authentication controls for system access.",
+      "keywords": "authentication,MFA,credentials",
+      "applicable_domain": "payments,identity"
+    },
+    {
+      "clause_id": "PCI-10",
+      "title": "Logging and monitoring",
+      "requirement_text": "Log and monitor access to system components and cardholder data.",
+      "keywords": "audit logs,monitoring,logging",
+      "applicable_domain": "payments,logging"
+    },
+    {
+      "clause_id": "PCI-11",
+      "title": "Security testing",
+      "requirement_text": "Regularly test security controls and processes, including required vulnerability and penetration testing.",
+      "keywords": "penetration testing,vulnerability scanning",
+      "applicable_domain": "payments,security testing"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "source": "RBI Digital Payment Security Controls",
+  "version": "RBI digital-payment security controls",
+  "records": [
+    {
+      "clause_id": "RBI-APPSEC",
+      "title": "Application security",
+      "requirement_text": "Apply secure-development and application-security controls across the lifecycle of digital payment services.",
+      "keywords": "application security,secure SDLC,payment",
+      "applicable_domain": "banking,digital payments,India"
+    },
+    {
+      "clause_id": "RBI-AUTH",
+      "title": "Authentication and access",
+      "requirement_text": "Use appropriate authentication and access controls to protect digital payment systems and sensitive operations.",
+      "keywords": "authentication,authorization,access control,MFA",
+      "applicable_domain": "banking,digital payments,India"
+    },
+    {
+      "clause_id": "RBI-LOG",
+      "title": "Logging and monitoring",
+      "requirement_text": "Maintain appropriate logging, monitoring and audit mechanisms for security events and payment operations.",
+      "keywords": "logging,monitoring,audit",
+      "applicable_domain": "banking,digital payments,India"
+    },
+    {
+      "clause_id": "RBI-VULN",
+      "title": "Vulnerability management",
+      "requirement_text": "Identify and address vulnerabilities through security testing, assessment and remediation.",
+      "keywords": "vulnerability,VAPT,remediation",
+      "applicable_domain": "banking,digital payments,India"
+    }
+  ]
+}

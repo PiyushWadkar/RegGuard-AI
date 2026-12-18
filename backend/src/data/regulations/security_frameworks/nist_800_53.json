@@ -1,0 +1,48 @@
+{
+  "source": "NIST SP 800-53 Security and Privacy Controls",
+  "version": "Revision 5",
+  "records": [
+    {
+      "clause_id": "NIST-AC",
+      "title": "Access Control",
+      "requirement_text": "Govern access to systems, accounts, functions and information according to authorizations.",
+      "keywords": "access control,authorization,least privilege",
+      "applicable_domain": "cybersecurity,privacy"
+    },
+    {
+      "clause_id": "NIST-AU",
+      "title": "Audit and Accountability",
+      "requirement_text": "Generate, protect, review and use audit records for accountability and security monitoring.",
+      "keywords": "audit,logging,accountability",
+      "applicable_domain": "cybersecurity,logging"
+    },
+    {
+      "clause_id": "NIST-CM",
+      "title": "Configuration Management",
+      "requirement_text": "Maintain secure system configurations and control configuration changes.",
+      "keywords": "configuration management,secure configuration,change control",
+      "applicable_domain": "cybersecurity,configuration"
+    },
+    {
+      "clause_id": "NIST-IA",
+      "title": "Identification and Authentication",
+      "requirement_text": "Identify and authenticate users, devices and processes before granting access where required.",
+      "keywords": "authentication,identity,MFA,credentials",
+      "applicable_domain": "cybersecurity,identity"
+    },
+    {
+      "clause_id": "NIST-SC",
+      "title": "System and Communications Protection",
+      "requirement_text": "Protect communications using secure transmission, boundary protection and cryptographic controls where appropriate.",
+      "keywords": "encryption,secure transmission,cryptography",
+      "applicable_domain": "cybersecurity,network security"
+    },
+    {
+      "clause_id": "NIST-SI",
+      "title": "System and Information Integrity",
+      "requirement_text": "Protect systems and information against flaws, malicious code, improper changes and integrity threats.",
+      "keywords": "integrity,malware,vulnerability",
+      "applicable_domain": "cybersecurity,software security"
+    }
+  ]
+}
